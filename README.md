@@ -18,6 +18,7 @@ I build **Agent Skills, MCP tools and security automation** around modern AI cod
 - [`agent-access-review#52`](https://github.com/Mihirajmera/agent-access-review/pull/52) — classify the Sentry MCP server in the access-review catalog.
 - [`unplugcheck#6`](https://github.com/iampelumiade/unplugcheck/pull/6) — detect Windows MCP client config locations for Claude Desktop, VS Code and Zed.
 - [`device-agent#12`](https://github.com/muffy86/device-agent/pull/12) — MCP stdio bridge example backed by the device-agent tool registry.
+- [`uv#23516`](https://github.com/astral-sh/uv/pull/23516) — fix duplicate anchors in the generated settings reference docs.
 
 ## Focus
 
