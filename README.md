@@ -1,0 +1,24 @@
+# gyy147852qq-boop
+
+I build **Agent Skills, MCP tools and security automation** around modern AI coding agents like [Qoder](https://qoder.com) and WorkBuddy.
+
+## Projects
+
+| Project | What it does |
+|---|---|
+| [vulbox-src-hunter](https://github.com/gyy147852qq-boop/vulbox-src-hunter) | VulBox SRC hunting skill for WorkBuddy and Qoder: human-in-the-loop verification, dedup ledger, stdio MCP server, report templates |
+| [ai-pc-agent](https://github.com/gyy147852qq-boop/ai-pc-agent) | Turn a web AI chat into a Windows agent: no API key, drives your logged-in DeepSeek/ChatGPT/Kimi page, executes PowerShell with risk gating and manual approval |
+| [edgeagent](https://github.com/gyy147852qq-boop/edgeagent) | Local Windows automation agent: Edge chat UI + sandboxed PowerShell executor + human approval gate |
+| [netmonitor-patch](https://github.com/gyy147852qq-boop/netmonitor-patch) | PyInstaller patch toolkit for NetMonitor (adds one-click network speed test) |
+
+## Open source contributions
+
+- [`membra#59`](https://github.com/abhisek11/membra/pull/59) — `membra mcp wrap` / `unwrap` to rewrite MCP client configs automatically.
+- [`sases#6`](https://github.com/SI-sases/sases/pull/6) — Claude/MCP client configuration example with placeholders and secret-handling guidance.
+
+## Focus
+
+- Agent Skills and MCP ecosystem tooling
+- Human-in-the-loop security workflows
+- Local-first AI agents on Windows
+- Reproducible CLI tooling with stdlib-only Python
