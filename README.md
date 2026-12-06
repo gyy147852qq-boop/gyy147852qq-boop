@@ -1,11 +1,13 @@
 # gyy147852qq-boop
 
-I build **Agent Skills, MCP tools and security automation** around modern AI coding agents like [Qoder](https://qoder.com) and WorkBuddy.
+I build **Agent Skills, MCP tools and security automation** around modern AI coding agents like [Qoder](https://qoder.com) and WorkBuddy, and I write **Lean 4 / Mathlib** proofs.
 
 ## Projects
 
 | Project | What it does |
 |---|---|
+| [erdos-formalization](https://github.com/gyy147852qq-boop/erdos-formalization) | Lean 4 formalization portfolio: 9 modules, 67 theorems, zero `sorry` — the structural reasons behind computational searches on Erdős problems |
+| [lean-proof-loop](https://github.com/gyy147852qq-boop/lean-proof-loop) | Lean 4 proof loop: an LLM writes tactics, the kernel decides. Generate → compile → feed errors back → retry → axiom audit |
 | [vulbox-src-hunter](https://github.com/gyy147852qq-boop/vulbox-src-hunter) | VulBox SRC hunting skill for WorkBuddy and Qoder: human-in-the-loop verification, dedup ledger, stdio MCP server, report templates |
 | [ai-pc-agent](https://github.com/gyy147852qq-boop/ai-pc-agent) | Turn a web AI chat into a Windows agent: no API key, drives your logged-in DeepSeek/ChatGPT/Kimi page, executes PowerShell with risk gating and manual approval |
 | [edgeagent](https://github.com/gyy147852qq-boop/edgeagent) | Local Windows automation agent: Edge chat UI + sandboxed PowerShell executor + human approval gate |
@@ -22,6 +24,7 @@ I build **Agent Skills, MCP tools and security automation** around modern AI cod
 
 ## Focus
 
+- Lean 4 formalization and evaluation of AI-generated proofs
 - Agent Skills and MCP ecosystem tooling
 - Human-in-the-loop security workflows
 - Local-first AI agents on Windows
