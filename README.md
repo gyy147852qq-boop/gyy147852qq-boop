@@ -41,6 +41,7 @@
 | --- | --- | --- |
 | **[末日镖局 · MISSION QUARTER](https://github.com/gyy147852qq-boop/mission-quarter-portfolio)** | Cocos Creator 3.8.8 · JavaScript | 2.5D 末世安保运营 RTS 作品集：28 关、6 大系统、**628 条自动化断言**、抖音小游戏包 7.85 MB · [在线试玩](https://gyy147852qq-boop.github.io/mission-quarter-portfolio/demo/) |
 | **[freebox](https://github.com/gyy147852qq-boop/freebox)** | Android · Java · WebView | 完全离线的免费游戏盒：39 款免费游戏导航 + 12 款原创 HTML5 小游戏，单 APK 约 400 KB，仅 `VIBRATE` 权限、不申请网络权限 |
+| **[single-file-tools](https://github.com/gyy147852qq-boop/single-file-tools)** | HTML · CSS · JavaScript | 14 个零依赖单文件网页小工具合集：每个工具 1 个 HTML 文件、断网可用、零网络请求；含可搜索首页、CI 单文件规则校验与 25 组逻辑测试 · [在线体验](https://gyy147852qq-boop.github.io/single-file-tools/) |
 
 #### AI Agent · 安全 · 形式化
 
